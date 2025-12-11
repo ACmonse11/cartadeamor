@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Carta para Él</title>
+<style>
+ /* Estilos base */
+ body {
+ font-family: 'Georgia', serif;
+ background: linear-gradient(135deg, #000000, #003366);
+ /* Usamos min-height para que ocupe toda la altura de la ventana
+       y se permita el scroll si el contenido es largo */
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ min-height: 100vh;
+ margin: 0;
+ padding: 20px; /* Espacio para que no se pegue a los bordes en móviles */
+ box-sizing: border-box;
+ }
+
+ .card {
+ background: #0d1b2a;
+ width: 100%; /* Ocupa todo el ancho disponible dentro del padding del body */
+ max-width: 650px; /* Límite máximo para pantallas grandes */
+ padding: 30px;
+ border-radius: 20px;
+ box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+ border: 2px solid #1e90ff;
+ box-sizing: border-box; /* Asegura que el padding no aumente el width total */
+}
+
+h1 {
+text-align: center;
+ color: #1e90ff;
+ font-size: 2.5rem; /* Aumento ligeramente el tamaño base */
+ margin-bottom: 20px;
+ }
+
+ p {
+ font-size: 1.1rem; /* Ajuste a un tamaño más común para el cuerpo de texto */
+ line-height: 1.6;
+ color: #dce3f0;
+ text-align: justify;
+ margin-bottom: 15px;
+ }
+
+ /* Corregí el error de párrafo vacío */
+ p:last-of-type {
+ margin-bottom: 0;
+}
+
+ .firma {
+ margin-top: 30px;
+ text-align: right;
+ font-style: italic;
+ color: #1e90ff;
+ font-size: 1.1rem;
+ }
+
+ /* Media Query para dispositivos móviles (pantallas de 480px o menos) */
+ @media (max-width: 480px) {
+ .card {
+padding: 20px; /* Reducir el padding interno */
+ }
+
+ h1 {
+ font-size: 2rem; /* Reducir el tamaño del título */
+ }
+
+ p, .firma {
+font-size: 1rem; /* Reducir el tamaño de la letra para mejor lectura */
+line-height: 1.5;
+ }
+
+body {
+padding: 10px; /* Reducir el espacio externo */
+ }
+ }
+
+</style>
+</head>
+<body>
+ <div class="card">
+ <h1>Para mi chico❣️</h1>
+ <p>
+ Te hice esta carta digital con mucho amor y dedicación, solo para decirte que en estos días contigo me he sentido muy bien y quiero recordarte que eres suficiente para mí en todos los sentidos, por cómo eres y por cómo me haces sentir.
+</p>
+ <p>
+Desde el día uno me sorprendió la conexión que tuvimos, al igual que la seguridad que me diste cuando nos vimos por primera vez. Valoro mucho que siempre me digas lo linda que estoy, y el detalle que tienes en recordar las cosas que me gustan o lo que hago. A pesar de lo ocupado que estás, siempre me das tiempo para mí, ya sea para ir a verme, escribirme una carta o por las salidas que tenemos.
+ </p>
+<p>
+Cuando empecé a conocerte más y más, supe que eres un chico súper inteligente, deportista, que sabe lo que quiere y que tiene una meta clara. Es raro que un chico a tu edad tenga todo esto, eres muy diferente y único. Me hiciste ver que las cosas que empiezan rápido no necesariamente terminarán rápido, porque tú elegiste quedarte y arriesgarte, no quiero que por ningún motivo pienses que quiero dejarte o alejarme, al contrario quiero estar contigo siempre si es que me lo permites y Te amo mucho Juan Gerardo de Leon gonzalez TE AMO MUCHOOOOOOOO.
+</p> 
+ <div class="firma">Con cariño,<br />Noely</div>
+ </div>
+</body>
+</html>
